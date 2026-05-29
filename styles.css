@@ -1,0 +1,116 @@
+/* Import zone */
+
+@import url(https://fonts.google.com/specimen/Montserrat);
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    background-color: hsl(30, 38%, 92%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    min-width: 35rem;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: hsl(228, 12%, 48%);
+    
+}
+
+body, footer{
+    flex-direction: column;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    object-fit: cover;
+    align-items: center;
+
+}
+
+.imagem {
+    height: 400px;
+    justify-self: end;
+    object-fit: cover;
+    
+}
+
+.foto {
+    width: 100%;
+    height: 100%;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.anuncio{
+    width: 266.66px;
+    height: 100%;
+    background-color: hsl(0, 0%, 100%);
+    justify-self: start;
+    box-sizing: border-box;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 25px;
+
+}
+
+.anuncio h1{
+    font-weight: bold;
+    font-family: 'Fraunces', serif;
+    color: hsl(0, 0%, 0%);
+}
+
+.anuncio p {
+    font-weight: 500;
+}
+
+.preco {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.preco-antigo{
+    text-decoration: line-through;
+
+}
+
+.preco-desconto {
+ font-family: 'Fraunces', serif;
+ font-size: 30px;
+ color: hsl(158, 36%, 37%);
+ font-weight: 700;
+
+}
+
+button {
+
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 10px;
+
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px 0px;
+    
+
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(158, 36%, 37%);
+
+
+    border-style: none;
+    outline: none;
+    border-radius: 4px;
+
+    transition: background-color 0.5s;
+
+}
+
+button:hover, button:focus-visible{
+    transform: scale(1.05);
+    background-color: hsl(158, 42%, 18%);
+    cursor: pointer;
+}

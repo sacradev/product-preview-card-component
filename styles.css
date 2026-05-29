@@ -9,15 +9,24 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    min-width: 35rem;
+    min-width: 50rem;
     font-family: "Montserrat", sans-serif;
-    font-size: 14px;
+    font-size: 1rem;
     color: hsl(228, 12%, 48%);
-    
+
+    margin: 0;
+    background-size: cover;
+    position: relative;
 }
 
-body, footer{
-    flex-direction: column;
+footer {
+    position: absolute;
+    bottom: 1px;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    margin-top: auto;
+
 }
 
 .container {
@@ -29,10 +38,10 @@ body, footer{
 }
 
 .imagem {
-    height: 400px;
+    height: 601px;
     justify-self: end;
     object-fit: cover;
-    
+
 }
 
 .foto {
@@ -42,26 +51,30 @@ body, footer{
     border-bottom-left-radius: 10px;
 }
 
-.anuncio{
-    width: 266.66px;
+.anuncio {
+    width: 400px;
     height: 100%;
     background-color: hsl(0, 0%, 100%);
     justify-self: start;
     box-sizing: border-box;
     border-top-right-radius: 10px;
     border-bottom-right-radius: 10px;
-    padding: 25px;
+    padding: 40px;
 
 }
 
-.anuncio h1{
+.anuncio h1 {
     font-weight: bold;
     font-family: 'Fraunces', serif;
     color: hsl(0, 0%, 0%);
+    font-size: 3rem;
 }
 
 .anuncio p {
     font-weight: 500;
+    word-spacing: 0.2rem;
+    line-height: 2rem;
+    width: 100%;
 }
 
 .preco {
@@ -69,19 +82,21 @@ body, footer{
     justify-content: start;
     align-items: center;
     flex-direction: row;
-    gap: 15px;
+    gap: 50px;
+    padding: 10px;
 }
 
-.preco-antigo{
+.preco-antigo {
     text-decoration: line-through;
-
+    justify-self: end;
 }
 
 .preco-desconto {
- font-family: 'Fraunces', serif;
- font-size: 30px;
- color: hsl(158, 36%, 37%);
- font-weight: 700;
+    font-family: 'Fraunces', serif;
+    font-size: 30px;
+    color: hsl(158, 36%, 37%);
+    font-weight: 700;
+    font-size: 2.5rem;
 
 }
 
@@ -89,13 +104,13 @@ button {
 
     display: flex;
     justify-content: center;
-    align-items: center; 
+    align-items: center;
     gap: 10px;
 
     width: 100%;
     margin-top: 20px;
-    padding: 10px 0px;
-    
+    padding: 15px 0px;
+
 
     color: hsl(0, 0%, 100%);
     background-color: hsl(158, 36%, 37%);
@@ -106,10 +121,12 @@ button {
     border-radius: 4px;
 
     transition: background-color 0.5s;
-
+    font-size: 1rem;
+    letter-spacing: 2px;
 }
 
-button:hover, button:focus-visible{
+button:hover,
+button:focus-visible {
     transform: scale(1.05);
     background-color: hsl(158, 42%, 18%);
     cursor: pointer;
